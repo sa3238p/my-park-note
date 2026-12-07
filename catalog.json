@@ -1,6 +1,6 @@
 {
   "format": "myParkNote-catalog",
-  "revision": "2026-12-06-r2-hotel",
+  "revision": "2026-12-07-r3-regular-food",
   "items": [
     {
       "name": "トイズ・ワンダラス・クリスマス！",
@@ -11614,6 +11614,5116 @@
           ]
         }
       }
+    },
+    {
+      "name": "シーフードのオムライス、カニクリームコロッケとトマトクリームソース",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1580",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-09-15",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ビーフシチューのオムライス、ベーコン添え",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1680",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-09-15",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミックスサラダ（ひよこ豆とポテトのコロッケ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-09-15",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フライドポテト",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "440",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-09-15",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "お子様セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "940",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-09-15",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コーヒー",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスコーヒー",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスウーロン茶",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コカ・コーラ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミルク（紙パック）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "190",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "紅茶",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "オレンジドリンク",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/344/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "グランマ・サラのキッチン",
+          "area": "クリッターカントリー",
+          "mo": true
+        },
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "グランマ・サラのキッチン",
+              "area": "クリッターカントリー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "クイーン・オブ・ケーキドリンク（チョコ＆バナナ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "750",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-11-01",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ローストチキン",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1780",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フランクステーキ、和風ソース",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1980",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "チーズハンバーグ、デミグラスソース",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1680",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "メカジキのオーブン焼き、トマト豆乳ソース",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1580",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ひよこ豆とポテトのコロッケ、トマト豆乳ソース",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1680",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミネストローネ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "480",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コーンチャウダー",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "480",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "シーザーサラダ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "750",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ライス",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "250",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "パン",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "250",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アンバースデーケーキ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "2300",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "カスタードプリン、スーベニアカップ付き",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1150",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ハートのストロベリームース、スーベニアプレート付き",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1250",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ラズベリー＆レモンムースケーキ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "650",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "お子様セット（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1040",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コーヒー（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスコーヒー（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスウーロン茶（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コカ・コーラ（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "紅茶（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "オレンジドリンク（クイーン・オブ・ハートのバンケットホール）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "380",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/349/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "クイーン・オブ・ハートのバンケットホール",
+          "area": "ファンタジーランド",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "クイーン・オブ・ハートのバンケットホール",
+              "area": "ファンタジーランド",
+              "mo": false,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ベジタブルとベーコンのクリームスープ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "400",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-11-15",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "骨付きチキンとハッシュドビーフライス（牛カルビ、エッグ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "骨付きチキンとハッシュドビーフライス（牛カルビ、エッグ） セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1740",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "エビフライとハッシュドビーフライス（牛カルビ、エッグ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "エビフライとハッシュドビーフライス（牛カルビ、エッグ） セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1740",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "チキンテンダーとチーズフライ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "650",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フレンチフライポテト",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "280",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/／追加店舗メニュー：https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        },
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "リトルグリーンまん、スーベニアケース付き",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1400",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "キッズ・プラズマセット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "940",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/352/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "プラズマ・レイズ・ダイナー",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "プラズマ・レイズ・ダイナー",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "おすすめバーガーセット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1440",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-04-01",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "おすすめバーガー（単品）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "900",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-04-01",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "スパークリングドリンク（パイナップル＆オレンジ、ナタデココ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "750",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-04-01",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ベーコンチーズバーガー（BBQトマトソース）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "750",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ベーコンチーズバーガー（BBQトマトソース） セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1290",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フライドチキンバーガー（タルタルソース）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "750",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フライドチキンバーガー（タルタルソース） セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1290",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/357/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "トゥモローランド・テラス",
+          "area": "トゥモローランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "トゥモローランド・テラス",
+              "area": "トゥモローランド",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "おにぎりサンド（牛カルビ）",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "710",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "おにぎりサンド（牛カルビ） セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1250",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "スモークターキーレッグ セット",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "1740",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミックスサラダ",
+      "category": "フード",
+      "park": "東京ディズニーランド",
+      "price": "780",
+      "link": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/339/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "キャンプ・ウッドチャック・キッチン",
+          "area": "ウエスタンランド",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "キャンプ・ウッドチャック・キッチン",
+              "area": "ウエスタンランド",
+              "mo": true,
+              "open": "10:30",
+              "close": "18:30"
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミートボール・スパゲッティ",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "スパゲッティ、ベジタブルソース",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "シーフードピッツァ（エッグ＆サーモントラウト）",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1400",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミックスサラダ（生ハム）",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "950",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "リトルグリーンまん",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "550",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "リトルグリーンまん、スーベニアケース付き",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1400",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コーヒー",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスコーヒー",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスウーロン茶",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コカ・コーラ",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミルク（紙パック）",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "190",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "紅茶",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/403/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。／追加店舗メニュー：https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "stores": [
+        {
+          "name": "ザンビーニ･ブラザーズ･リストランテ",
+          "area": "メディテレーニアンハーバー",
+          "mo": true
+        },
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ザンビーニ･ブラザーズ･リストランテ",
+              "area": "メディテレーニアンハーバー",
+              "mo": true,
+              "open": "",
+              "close": ""
+            },
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ルーベン･ホットサンド",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1180",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ルーベン･ホットサンド セット",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1720",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "デニッシュサンド",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1090",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "デニッシュサンド セット",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "1630",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フレンチフライポテト",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "280",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミックスサラダ（パストラミビーフ）",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "950",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "チーズケーキ",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "700",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "2026-07-01",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "オレンジドリンク",
+      "category": "フード",
+      "park": "東京ディズニーシー",
+      "price": "360",
+      "link": "https://www.tokyodisneyresort.jp/tds/restaurant/food/422/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ニューヨーク・デリ",
+          "area": "アメリカンウォーターフロント",
+          "mo": true
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "",
+      "officialDays": {
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ニューヨーク・デリ",
+              "area": "アメリカンウォーターフロント",
+              "mo": true,
+              "open": "",
+              "close": ""
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ココア",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "和歌山産　温州みかんジュース",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "青森産　りんごジュース",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1200",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "コカ・コーラ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1000",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ジンジャーエール",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1000",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ロイヤルミルクティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "カフェモカ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスコーヒー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "エスプレッソ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスカフェラテ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "カプチーノ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ダージリンティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アッサムティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "セイロンティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アールグレイティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "アイスティー",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1100",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ミント＆フレッシュ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "フルーティカモミール",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "スイートベリーズ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "クリームオレンジ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ホワイトチョコレート",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ハニーシナモンラテ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "ホワイトモカ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "キャラメルミルク",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1300",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/hyperion_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。",
+      "stores": [
+        {
+          "name": "ハイピリオン・ラウンジ",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "12:00",
+          "close": "20:00",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "closed": false,
+          "stores": [
+            {
+              "name": "ハイピリオン・ラウンジ",
+              "area": "ディズニーアンバサダーホテル",
+              "open": "12:00",
+              "close": "20:00",
+              "mo": false
+            }
+          ],
+          "detail": "メニュー掲載確認。営業時間は既存店舗データを使用（未確認は空欄）。"
+        }
+      }
+    },
+    {
+      "name": "モッツァレッラと生ハムのミッキーサンドウィッチ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1500",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/tick_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。朝食メニュー。ドリンク付き1800円。",
+      "stores": [
+        {
+          "name": "チックタック・ダイナー",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "",
+          "close": "",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {}
+    },
+    {
+      "name": "コーンクリームスープ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "500",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/tick_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。朝食メニュー。",
+      "stores": [
+        {
+          "name": "チックタック・ダイナー",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "",
+          "close": "",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {}
+    },
+    {
+      "name": "タマゴとツナとモルタデッラのミッキーサンドウィッチ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1500",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/tick_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。ランチ／ディナー。ドリンク付き1800円。",
+      "stores": [
+        {
+          "name": "チックタック・ダイナー",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "",
+          "close": "",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {}
+    },
+    {
+      "name": "バジルチキンとコールスローのミッキーサンドウィッチ",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1500",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/tick_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。ランチ／ディナー。ドリンク付き1800円。",
+      "stores": [
+        {
+          "name": "チックタック・ダイナー",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "",
+          "close": "",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {}
+    },
+    {
+      "name": "アボカドシュリンプとスモークサーモンのベーグル",
+      "category": "フード",
+      "park": "ホテル",
+      "price": "1500",
+      "link": "https://www.tokyodisneyresort.jp/hotel/dah/restaurant/tick_menu/",
+      "note": "公式店舗メニュー掲載（2026-12-07確認）。価格・販売状況は変更の場合あり。ランチ／ディナー。ドリンク付き1800円。",
+      "stores": [
+        {
+          "name": "チックタック・ダイナー",
+          "area": "ディズニーアンバサダーホテル",
+          "open": "",
+          "close": "",
+          "mo": false
+        }
+      ],
+      "foodType": "regular",
+      "saleStart": "",
+      "saleEnd": "2027-03-31",
+      "officialDays": {}
     }
   ]
 }

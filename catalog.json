@@ -1,13 +1,13 @@
 {
   "format": "myParkNote-catalog",
-  "revision": "2026-12-07-r3-regular-food",
+  "revision": "2026-12-07-r4-show-schedules",
   "items": [
     {
       "name": "トイズ・ワンダラス・クリスマス！",
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7003/",
       "note": "",
       "stores": [
         {
@@ -17,7 +17,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "12:45"
           ],
@@ -26,12 +26,207 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "12:45"
           ],
           "detail": "DPA対象",
           "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:45"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
           "hours": ""
         }
       }
@@ -41,7 +236,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7000/",
       "note": "",
       "stores": [
         {
@@ -51,7 +246,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "15:30"
           ],
@@ -60,9 +255,216 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "15:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [
+            "14:15"
           ],
           "detail": "DPA対象",
           "closed": false,
@@ -75,7 +477,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/913/",
       "note": "",
       "stores": [
         {
@@ -85,7 +487,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "19:00"
           ],
@@ -94,7 +496,214 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:00"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "19:00"
           ],
@@ -109,7 +718,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/951/",
       "note": "",
       "stores": [
         {
@@ -119,7 +728,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "20:30"
           ],
@@ -128,12 +737,207 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "20:30"
           ],
           "detail": "花火",
           "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
           "hours": ""
         }
       }
@@ -143,7 +947,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/985/",
       "note": "",
       "stores": [
         {
@@ -153,7 +957,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "12:30",
             "13:45",
@@ -166,7 +970,306 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:30",
+            "13:45",
+            "15:00",
+            "16:50",
+            "18:05"
+          ],
+          "detail": "エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "12:30",
             "13:45",
@@ -185,7 +1288,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7200/",
       "note": "",
       "stores": [
         {
@@ -195,14 +1298,175 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
           "detail": "要予約。時間は予約時確認",
           "closed": false,
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [],
           "detail": "要予約。時間は予約時確認",
           "closed": false,
@@ -215,7 +1479,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/895/",
       "note": "",
       "stores": [
         {
@@ -225,7 +1489,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "10:50",
             "12:15",
@@ -238,7 +1502,306 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:50",
+            "12:15",
+            "13:40",
+            "15:45",
+            "17:10"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "10:50",
             "12:15",
@@ -257,7 +1820,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7204/",
       "note": "",
       "stores": [
         {
@@ -267,7 +1830,7 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "12:10",
             "13:35",
@@ -280,7 +1843,306 @@
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:10",
+            "13:35",
+            "15:00",
+            "17:05",
+            "18:30"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "12:10",
             "13:35",
@@ -629,7 +2491,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7800/",
       "note": "",
       "stores": [
         {
@@ -639,16 +2501,177 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         }
@@ -659,7 +2682,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/monthly/stop/",
       "note": "",
       "stores": [
         {
@@ -669,16 +2692,177 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         }
@@ -689,7 +2873,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーランド",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tdl/daily/calendar/20261209/",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/970/",
       "note": "",
       "stores": [
         {
@@ -699,17 +2883,178 @@
       ],
       "officialDays": {
         "2026-12-09": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         },
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
           "closed": true,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
           "hours": ""
         }
       }
@@ -1077,7 +3422,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/952/",
       "note": "",
       "stores": [
         {
@@ -1087,12 +3432,216 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "20:30"
           ],
           "detail": "花火",
           "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
           "hours": ""
         }
       }
@@ -1102,7 +3651,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7404/",
       "note": "",
       "stores": [
         {
@@ -1112,10 +3661,256 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "10:35",
             "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "10:35",
+            "14:00"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:15",
+            "13:45",
+            "15:45"
           ],
           "detail": "",
           "closed": false,
@@ -1128,7 +3923,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/953/",
       "note": "",
       "stores": [
         {
@@ -1138,13 +3933,235 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [
             "11:40",
             "15:15"
           ],
           "detail": "",
           "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:40",
+            "15:15"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
           "hours": ""
         }
       }
@@ -1154,7 +4171,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7405/",
       "note": "",
       "stores": [
         {
@@ -1164,7 +4181,247 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:15",
+            "20:55"
+          ],
+          "detail": "",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "20:15",
             "20:55"
@@ -1180,7 +4437,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/967/",
       "note": "",
       "stores": [
         {
@@ -1190,7 +4447,223 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "19:30"
+          ],
+          "detail": "DPA対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "19:30"
           ],
@@ -1205,7 +4678,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7601/",
       "note": "",
       "stores": [
         {
@@ -1215,7 +4688,175 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "要予約。時間は予約時確認",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [],
           "detail": "要予約。時間は予約時確認",
           "closed": false,
@@ -1228,7 +4869,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7604/",
       "note": "",
       "stores": [
         {
@@ -1238,7 +4879,295 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "12:50",
+            "14:35",
+            "16:55",
+            "18:40"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "12:50",
             "14:35",
@@ -1256,7 +5185,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7602/",
       "note": "",
       "stores": [
         {
@@ -1266,7 +5195,319 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "11:00",
+            "12:25",
+            "13:50",
+            "15:55",
+            "17:20"
+          ],
+          "detail": "DPA・エントリー受付対象",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
           "times": [
             "11:00",
             "12:25",
@@ -1446,7 +5687,7 @@
       "category": "ショー・パレード",
       "park": "東京ディズニーシー",
       "price": "",
-      "link": "https://www.tokyodisneyresort.jp/tds/daily/calendar/20261212/",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7801/",
       "note": "",
       "stores": [
         {
@@ -1456,9 +5697,177 @@
       ],
       "officialDays": {
         "2026-12-12": {
-          "checked": "2026-12-06",
+          "checked": "2026-12-07",
           "times": [],
-          "detail": "",
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "休止予定",
           "closed": true,
           "hours": ""
         }
@@ -16724,6 +21133,412 @@
       "saleStart": "",
       "saleEnd": "2027-03-31",
       "officialDays": {}
+    },
+    {
+      "name": "ニューデイ、ニュードリームス",
+      "category": "ショー・パレード",
+      "park": "東京ディズニーランド",
+      "price": "",
+      "link": "https://www.tokyodisneyresort.jp/tdl/show/schedule/7802/",
+      "note": "",
+      "stores": [
+        {
+          "name": "",
+          "area": "パークワイド"
+        }
+      ],
+      "officialDays": {
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        }
+      }
+    },
+    {
+      "name": "ニューデイ、ニュードリームス",
+      "category": "ショー・パレード",
+      "park": "東京ディズニーシー",
+      "price": "",
+      "link": "https://www.tokyodisneyresort.jp/tds/show/schedule/7803/",
+      "note": "",
+      "stores": [
+        {
+          "name": "",
+          "area": "パークワイド"
+        }
+      ],
+      "officialDays": {
+        "2026-12-07": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-08": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-09": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-10": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-11": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-12": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-13": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-14": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-15": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-16": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-17": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-18": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-19": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-20": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-21": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-22": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-23": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-24": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-25": {
+          "checked": "2026-12-07",
+          "times": [],
+          "detail": "公演期間外",
+          "closed": true,
+          "hours": ""
+        },
+        "2026-12-26": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-27": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-28": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-29": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-30": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        },
+        "2026-12-31": {
+          "checked": "2026-12-07",
+          "times": [
+            "20:30"
+          ],
+          "detail": "花火",
+          "closed": false,
+          "hours": ""
+        }
+      }
     }
   ]
 }
